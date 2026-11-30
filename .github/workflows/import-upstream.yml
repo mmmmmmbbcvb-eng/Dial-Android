@@ -1,0 +1,23 @@
+name: Import original Dial repository
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  mirror-upstream:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Mirror steeben/Dial into this repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git clone --mirror https://github.com/steeben/Dial.git upstream.git
+          cd upstream.git
+          git remote add destination "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git push --mirror destination
