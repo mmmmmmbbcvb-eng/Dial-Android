@@ -5,7 +5,6 @@ on:
 
 permissions:
   contents: write
-  workflows: write
 
 jobs:
   import-upstream:
@@ -16,8 +15,9 @@ jobs:
 
       - name: Push branches and tags only
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ secrets.IMPORT_TOKEN }}
         run: |
+          test -n "$GH_TOKEN" || { echo "Missing IMPORT_TOKEN repository secret"; exit 1; }
           cd upstream.git
           git remote add destination "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           git push --force destination 'refs/heads/*:refs/heads/*'
