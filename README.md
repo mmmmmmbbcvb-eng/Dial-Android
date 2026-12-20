@@ -1,6 +1,6 @@
 # Dial Android
 
-Imported from the Sketchware Pro project `Dial_v19_lyrics_share.swb`.
+`.
 
 ## Source snapshot
 - Package: `com.my.dial`
