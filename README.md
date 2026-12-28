@@ -22,8 +22,6 @@ A music experience built around discovery, listening, and connection.
   <a href="https://github.com/mmmmmmbbcvb-eng/Dial-Android/issues">Report a problem</a>
 </p>
 
-<img src="https://raw.githubusercontent.com/mmmmmmbbcvb-eng/Dial/main/Banner.png" alt="Dial — Music for everyone" width="100%">
-
 </div>
 
 ---
@@ -134,8 +132,17 @@ Get the latest version of Dial for Android.
 Stay connected for announcements, new releases, and updates.
 
 - **GitHub:** [Dial Android](https://github.com/mmmmmmbbcvb-eng/Dial-Android)
-- **Telegram:** Add your channel link
-- **TikTok:** Add your profile link
+<div align="center">
+
+<a href="https://t.me/dail1023">
+  <img src="https://img.shields.io/badge/TELEGRAM-JOIN%20CHANNEL-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Join Dial on Telegram">
+</a>
+&nbsp;
+<a href="https://www.tiktok.com/@dail10231">
+  <img src="https://img.shields.io/badge/TIKTOK-FOLLOW%20DIAL-111111?style=for-the-badge&logo=tiktok&logoColor=white" alt="Follow Dial on TikTok">
+</a>
+
+</div>
 
 ---
 
