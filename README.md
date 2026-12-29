@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mmmmmmbbcvb-eng/Dial/main/docs/dial-logo-dark.png" alt="Dial" width="190">
+<img src="https://raw.githubusercontent.com/mmmmmmbbcvb-eng/Dial-Android/main/docs/dial-app-icon.webp" alt="Dial app icon" width="190">
 
 # DIAL
 ### Your music. Your world. Your people.
