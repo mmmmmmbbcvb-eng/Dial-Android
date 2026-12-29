@@ -7,6 +7,8 @@
 
 A music experience built around discovery, listening, and connection.
 
+**Android package:** `com.my.dial`
+
 <p>
   <a href="https://mmmmmmbbcvb-eng.github.io/dial-/">🌐 Official Website</a>
   ·
