@@ -7,6 +7,7 @@
 
 A music experience built around discovery, listening, and connection.
 
+**App name:** `Dial`  
 **Android package:** `com.my.dial`
 
 <p>
