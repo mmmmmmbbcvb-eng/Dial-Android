@@ -10,6 +10,9 @@ A music experience built around discovery, listening, and connection.
 <p>
   <a href="https://mmmmmmbbcvb-eng.github.io/dial-/">🌐 Official Website</a>
   ·
+  <a href="https://github.com/mmmmmmbbcvb-eng/Dial-Android/releases">
+    <img src="https://img.shields.io/github/downloads/mmmmmmbbcvb-eng/Dial-Android/total?style=for-the-badge&label=TOTAL%20DOWNLOADS&color=2ea44f&logo=github" alt="Total GitHub release downloads">
+  </a>
   <a href="https://github.com/mmmmmmbbcvb-eng/Dial-Android/releases/latest">
     <img src="https://img.shields.io/badge/DOWNLOAD%20LATEST%20VERSION-v1.7.0-111111?style=for-the-badge&logo=android&logoColor=white" alt="Download Dial">
   </a>
