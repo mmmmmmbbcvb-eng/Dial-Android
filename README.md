@@ -22,7 +22,7 @@ A music experience built around discovery, listening, and connection.
 </p>
 
 <p>
-  <a href="https://github.com/mmmmmmbbcvb-eng/Dial-Android/releases/latest"><img src="https://img.shields.io/badge/LATEST%20RELEASE-v1.7.0-171717?style=for-the-badge&logo=android&logoColor=E3735E" alt="Latest release"></a>
+  <a href="https://github.com/mmmmmmbbcvb-eng/Dial-Android/releases/latest"><img src="https://img.shields.io/github/v/release/mmmmmmbbcvb-eng/Dial-Android?display_name=tag&style=for-the-badge&logo=android&logoColor=E3735E&label=LATEST%20RELEASE&color=171717" alt="Latest release"></a>
   <a href="https://github.com/mmmmmmbbcvb-eng/Dial-Android/releases"><img src="https://img.shields.io/badge/ALL%20VERSIONS-EXPLORE-303030?style=for-the-badge&logo=github&logoColor=white" alt="All releases"></a>
 </p>
 
@@ -140,7 +140,7 @@ Download the latest Android release from GitHub.
 | Package name | `com.my.dial` |
 | Platform | Android |
 | Main language | Java |
-| Current release label | v1.7.0 |
+| Latest release | [View automatically detected version](https://github.com/mmmmmmbbcvb-eng/Dial-Android/releases/latest) |
 | Website | [dial website](https://mmmmmmbbcvb-eng.github.io/dial-/) |
 | Source code | [Dial Android repository](https://github.com/mmmmmmbbcvb-eng/Dial-Android) |
 
