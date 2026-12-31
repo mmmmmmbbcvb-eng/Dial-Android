@@ -1,11 +1,7 @@
 <div align="center">
 
-<a href="https://rookieenough.github.io/Orion-Data/app/?id=dial-android" title="View Dial Android on Orion Store">
-  <img src="https://raw.githubusercontent.com/mmmmmmbbcvb-eng/Dial-Android/main/docs/dial-app-icon.webp" alt="Dial Android — View on Orion Store" width="148">
-</a>
-
-<a href="https://rookieenough.github.io/Orion-Data/app/?id=dial-android">
-  <img src="https://img.shields.io/badge/ORION%20STORE-VIEW%20DIAL%20ANDROID-E3735E?style=for-the-badge&logo=android&logoColor=white" alt="View Dial Android on Orion Store">
+<a href="https://rookieenough.github.io/Orion-Data/app/?id=dial-android" title="Get Dial on Orion Store">
+  <img src="https://raw.githubusercontent.com/mmmmmmbbcvb-eng/Dial-Android/main/docs/orion-store-badge.svg" alt="Get on Orion Store" width="100%">
 </a>
 
 # DIAL
