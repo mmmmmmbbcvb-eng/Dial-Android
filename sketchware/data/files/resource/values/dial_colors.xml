@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="dial_text">#FFFFFFFF</color>
+    <color name="dial_text2">#A6FFFFFF</color>
+    <color name="dial_text3">#66FFFFFF</color>
+    <color name="dial_glass_fill">#00000000</color>
+    <color name="dial_glass_menu">#00000000</color>
+    <color name="dial_glass_hi">#1AFFFFFF</color>
+    <color name="dial_glass_lo">#00000000</color>
+    <color name="dial_glass_sel">#24FFFFFF</color>
+    <color name="dial_ground">#FF141414</color>
+    <color name="dial_scrim">#E6000000</color>
+</resources>

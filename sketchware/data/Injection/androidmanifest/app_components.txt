@@ -1,0 +1,346 @@
+<activity
+    android:name=".DialActivity"
+    android:enableOnBackInvokedCallback="true"
+    android:exported="true"
+    android:screenOrientation="portrait"
+    android:windowSoftInputMode="stateHidden|adjustNothing">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.APP_MUSIC" />
+    </intent-filter>
+</activity>
+
+<service
+    android:name=".PlayerService"
+    android:exported="false"
+    android:foregroundServiceType="mediaPlayback" />
+<service
+    android:name=".BackupJobService"
+    android:exported="false"
+    android:permission="android.permission.BIND_JOB_SERVICE" />
+
+<activity-alias
+    android:name=".LauncherDark"
+    android:enabled="true"
+    android:exported="true"
+    android:icon="@mipmap/ic_launcher_dark"
+    android:roundIcon="@mipmap/ic_launcher_dark"
+    android:targetActivity=".DialActivity">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity-alias>
+
+<activity-alias
+    android:name=".LauncherDefault"
+    android:enabled="false"
+    android:exported="true"
+    android:icon="@mipmap/ic_launcher_bright"
+    android:roundIcon="@mipmap/ic_launcher_bright"
+    android:targetActivity=".DialActivity">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity-alias>
+
+<activity-alias
+    android:name=".LauncherBlueDark"
+    android:enabled="false"
+    android:exported="true"
+    android:icon="@mipmap/ic_launcher_blue_dark"
+    android:roundIcon="@mipmap/ic_launcher_blue_dark"
+    android:targetActivity=".DialActivity">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity-alias>
+
+<activity-alias
+    android:name=".LauncherBlue"
+    android:enabled="false"
+    android:exported="true"
+    android:icon="@mipmap/ic_launcher_blue"
+    android:roundIcon="@mipmap/ic_launcher_blue"
+    android:targetActivity=".DialActivity">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity-alias>
+
+<activity-alias
+    android:name=".LauncherGreenDark"
+    android:enabled="false"
+    android:exported="true"
+    android:icon="@mipmap/ic_launcher_green_dark"
+    android:roundIcon="@mipmap/ic_launcher_green_dark"
+    android:targetActivity=".DialActivity">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity-alias>
+
+<activity-alias
+    android:name=".LauncherGreen"
+    android:enabled="false"
+    android:exported="true"
+    android:icon="@mipmap/ic_launcher_green"
+    android:roundIcon="@mipmap/ic_launcher_green"
+    android:targetActivity=".DialActivity">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity-alias>
+
+<activity-alias
+    android:name=".LauncherPinkDark"
+    android:enabled="false"
+    android:exported="true"
+    android:icon="@mipmap/ic_launcher_pink_dark"
+    android:roundIcon="@mipmap/ic_launcher_pink_dark"
+    android:targetActivity=".DialActivity">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity-alias>
+
+<activity-alias
+    android:name=".LauncherPink"
+    android:enabled="false"
+    android:exported="true"
+    android:icon="@mipmap/ic_launcher_pink"
+    android:roundIcon="@mipmap/ic_launcher_pink"
+    android:targetActivity=".DialActivity">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity-alias>
+
+<activity-alias
+    android:name=".LauncherOrangeDark"
+    android:enabled="false"
+    android:exported="true"
+    android:icon="@mipmap/ic_launcher_orange_dark"
+    android:roundIcon="@mipmap/ic_launcher_orange_dark"
+    android:targetActivity=".DialActivity">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity-alias>
+
+<activity-alias
+    android:name=".LauncherOrange"
+    android:enabled="false"
+    android:exported="true"
+    android:icon="@mipmap/ic_launcher_orange"
+    android:roundIcon="@mipmap/ic_launcher_orange"
+    android:targetActivity=".DialActivity">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity-alias>
+
+<activity-alias
+    android:name=".LauncherPurpleDark"
+    android:enabled="false"
+    android:exported="true"
+    android:icon="@mipmap/ic_launcher_purple_dark"
+    android:roundIcon="@mipmap/ic_launcher_purple_dark"
+    android:targetActivity=".DialActivity">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity-alias>
+
+<activity-alias
+    android:name=".LauncherPurple"
+    android:enabled="false"
+    android:exported="true"
+    android:icon="@mipmap/ic_launcher_purple"
+    android:roundIcon="@mipmap/ic_launcher_purple"
+    android:targetActivity=".DialActivity">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity-alias>
+
+<activity-alias
+    android:name=".LauncherYellowDark"
+    android:enabled="false"
+    android:exported="true"
+    android:icon="@mipmap/ic_launcher_yellow_dark"
+    android:roundIcon="@mipmap/ic_launcher_yellow_dark"
+    android:targetActivity=".DialActivity">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity-alias>
+
+<activity-alias
+    android:name=".LauncherYellow"
+    android:enabled="false"
+    android:exported="true"
+    android:icon="@mipmap/ic_launcher_yellow"
+    android:roundIcon="@mipmap/ic_launcher_yellow"
+    android:targetActivity=".DialActivity">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity-alias>
+
+<activity-alias
+    android:name=".LauncherMonoDark"
+    android:enabled="false"
+    android:exported="true"
+    android:icon="@mipmap/ic_launcher_mono_dark"
+    android:roundIcon="@mipmap/ic_launcher_mono_dark"
+    android:targetActivity=".DialActivity">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity-alias>
+
+<activity-alias
+    android:name=".LauncherMono"
+    android:enabled="false"
+    android:exported="true"
+    android:icon="@mipmap/ic_launcher_mono"
+    android:roundIcon="@mipmap/ic_launcher_mono"
+    android:targetActivity=".DialActivity">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity-alias>
+
+<activity-alias
+    android:name=".LauncherGlassIconDark"
+    android:enabled="false"
+    android:exported="true"
+    android:icon="@mipmap/ic_launcher_glass_dark"
+    android:roundIcon="@mipmap/ic_launcher_glass_dark"
+    android:targetActivity=".DialActivity">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity-alias>
+
+<activity-alias
+    android:name=".LauncherGlassIcon"
+    android:enabled="false"
+    android:exported="true"
+    android:icon="@mipmap/ic_launcher_glass"
+    android:roundIcon="@mipmap/ic_launcher_glass"
+    android:targetActivity=".DialActivity">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity-alias>
+
+<activity-alias
+    android:name=".LauncherAdaptiveDark"
+    android:enabled="false"
+    android:exported="true"
+    android:icon="@mipmap/ic_launcher_adaptive_dark"
+    android:roundIcon="@mipmap/ic_launcher_adaptive_dark"
+    android:targetActivity=".DialActivity">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity-alias>
+
+<activity-alias
+    android:name=".LauncherAdaptive"
+    android:enabled="false"
+    android:exported="true"
+    android:icon="@mipmap/ic_launcher_adaptive"
+    android:roundIcon="@mipmap/ic_launcher_adaptive"
+    android:targetActivity=".DialActivity">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity-alias>
+
+<receiver
+    android:name=".DialWidget"
+    android:exported="true"
+    android:label="Dial">
+    <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+    </intent-filter>
+    <meta-data
+        android:name="android.appwidget.provider"
+        android:resource="@xml/dial_widget_info" />
+</receiver>
+
+<activity
+    android:name=".LockActivity"
+    android:exported="false"
+    android:excludeFromRecents="true"
+    android:launchMode="singleInstance"
+    android:taskAffinity=""
+    android:screenOrientation="portrait"
+    android:showWhenLocked="true"
+    android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen" />
+
+<activity
+    android:name=".GoogleSignActivity"
+    android:exported="false"
+    android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+<activity
+    android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+    android:excludeFromRecents="true"
+    android:exported="false"
+    android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+<activity
+    android:name="com.google.android.gms.common.api.GoogleApiActivity"
+    android:exported="false"
+    android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+<activity
+    android:name=".QuickPanelActivity"
+    android:exported="false"
+    android:excludeFromRecents="true"
+    android:launchMode="singleTask"
+    android:taskAffinity=""
+    android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+<service
+    android:name=".QuickTileService"
+    android:exported="true"
+    android:icon="@drawable/ic_dial_mark"
+    android:label="Dial"
+    android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+    <intent-filter>
+        <action android:name="android.service.quicksettings.action.QS_TILE" />
+    </intent-filter>
+</service>
+
+<activity
+    android:name=".EvamuPick"
+    android:exported="false"
+    android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+<activity
+    android:name=".CanvasPick"
+    android:exported="false"
+    android:theme="@android:style/Theme.Translucent.NoTitleBar" />

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One line of Dial's menu (IosMenuRow): 8dp in from the panel, 44dp at least, the glyph in a 28dp column. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="8dp"
+    android:layout_marginRight="8dp"
+    android:gravity="center_vertical"
+    android:minHeight="44dp"
+    android:orientation="horizontal"
+    android:paddingBottom="11dp"
+    android:paddingLeft="12dp"
+    android:paddingRight="14dp"
+    android:paddingTop="11dp">
+
+    <ImageView
+        android:id="@+id/menu_icon"
+        android:layout_width="28dp"
+        android:layout_height="21dp"
+        android:scaleType="fitCenter" />
+
+    <TextView
+        android:id="@+id/menu_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:textColor="@color/dial_text"
+        android:textSize="17sp" />
+</LinearLayout>

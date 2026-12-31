@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/page_library"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:visibility="gone">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.my.dial.TopBlurBar
+            android:id="@+id/lib_header"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingLeft="12dp"
+            android:paddingRight="16dp">
+
+            <FrameLayout
+                android:id="@+id/lib_back"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_marginRight="8dp"
+                android:contentDescription="Back"
+                android:visibility="gone">
+                <com.my.dial.LiquidGlassSurface
+                    android:id="@+id/lib_back_glass"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:padding="11dp"
+                    android:src="@drawable/ic_back" />
+            </FrameLayout>
+
+            <ImageView
+                android:id="@+id/lib_mark"
+                android:layout_width="43dp"
+                android:layout_height="56dp"
+                android:layout_marginLeft="8dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_dial_mark" />
+
+            <TextView
+                android:id="@+id/lib_title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="Library"
+                android:textColor="@color/dial_text"
+                android:textSize="32sp" />
+
+            <FrameLayout
+                android:id="@+id/lib_tabs_slot"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_weight="1"
+                android:visibility="gone" />
+
+            <FrameLayout
+                android:id="@+id/lib_pill_wrap"
+                android:layout_width="44dp"
+                android:layout_height="44dp">
+                <com.my.dial.LiquidGlassSurface
+                    android:id="@+id/lib_pill_glass"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingLeft="6dp"
+                    android:paddingRight="6dp">
+                    <ImageView
+                        android:id="@+id/lib_more"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:visibility="gone"
+                        android:layout_weight="1"
+                        android:padding="11dp"
+                        android:src="@drawable/ic_more_horiz" />
+                    <ImageView
+                        android:id="@+id/lib_profile"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:background="@drawable/bg_profile_dot"
+                        android:padding="6dp"
+                        android:src="@drawable/ic_person" />
+                </LinearLayout>
+            </FrameLayout>
+
+            <FrameLayout
+                android:id="@+id/lib_account_wrap"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginLeft="8dp"
+                android:contentDescription="Account"
+                android:visibility="gone">
+                <com.my.dial.LiquidGlassSurface
+                    android:id="@+id/lib_account_glass"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+                <ImageView
+                    android:id="@+id/lib_profile_sub"
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/bg_avatar_disc"
+                    android:padding="5dp"
+                    android:scaleType="center"
+                    android:src="@drawable/ic_person_grey" />
+            </FrameLayout>
+        </com.my.dial.TopBlurBar>
+
+        <FrameLayout
+            android:id="@+id/lib_body"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <com.my.dial.IosScrollView
+                android:id="@+id/lib_home_scroll"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clipToPadding="false"
+                android:overScrollMode="always"
+                android:paddingBottom="90dp"
+                android:scrollbars="none">
+                <LinearLayout
+                    android:id="@+id/lib_home_feed"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" />
+            </com.my.dial.IosScrollView>
+
+            <LinearLayout
+                android:id="@+id/lib_sub"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:id="@+id/lib_count_row"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingBottom="6dp"
+                    android:paddingLeft="16dp"
+                    android:paddingRight="16dp"
+                    android:paddingTop="4dp">
+                    <ImageView
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:src="@drawable/ic_library_lines" />
+                    <TextView
+                        android:id="@+id/lib_count"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="8dp"
+                        android:includeFontPadding="false"
+                        android:textColor="#FF8E8E93"
+                        android:textSize="12sp" />
+                </LinearLayout>
+
+                <com.my.dial.IosRecyclerView
+                    android:id="@+id/lib_list"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:clipToPadding="false"
+                    android:overScrollMode="never"
+                    android:paddingBottom="90dp" />
+            </LinearLayout>
+        </FrameLayout>
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/fab_shuffle"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_gravity="bottom|right"
+        android:layout_marginBottom="170dp"
+        android:layout_marginRight="16dp"
+        android:background="@drawable/bg_glass_circle"
+        android:visibility="gone">
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_shuffle" />
+    </FrameLayout>
+</FrameLayout>

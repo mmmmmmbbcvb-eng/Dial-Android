@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dial's own theme over Sketchware's AppTheme: a black window, so nothing flashes white before Home. -->
+    <style name="Theme.Dial" parent="AppTheme">
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+</resources>

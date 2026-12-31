@@ -1,0 +1,6 @@
+[
+  {
+    "name": "_application_attrs",
+    "value": "android:theme=\"@style/Theme.Dial\" android:roundIcon=\"@mipmap/ic_launcher\" android:enableOnBackInvokedCallback=\"true\""
+  }
+]

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/page_podcasts" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:visibility="gone">
+    <com.my.dial.TopBlurBar android:id="@+id/podcasts_header" android:layout_width="match_parent" android:layout_height="56dp"
+        android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="20dp" android:paddingRight="20dp">
+        <ImageView android:layout_width="43dp" android:layout_height="56dp"
+            android:scaleType="fitCenter" android:src="@drawable/ic_dial_mark" />
+        <TextView android:id="@+id/podcasts_title" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:layout_marginLeft="14dp" android:maxLines="1"
+            android:text="Podcasts" android:textColor="@color/dial_text" android:textSize="30sp" />
+    </com.my.dial.TopBlurBar>
+    <com.my.dial.IosScrollView android:id="@+id/podcasts_scroll" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:clipToPadding="false" android:overScrollMode="always"
+        android:paddingBottom="90dp" android:scrollbars="none">
+        <LinearLayout android:id="@+id/podcasts_feed" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical" />
+    </com.my.dial.IosScrollView>
+</LinearLayout>
