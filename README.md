@@ -79,30 +79,29 @@ Keep playlists, saved tracks, albums, and your collection organised.
 ## 🖼️ A look inside Dial
 
 <div align="center">
+  <img src="docs/screenshots/12-banner.jpg" alt="Dial: listen, rate, discover" width="100%">
   <table>
     <tr>
-      <td width="50%" align="center">
-        <img src="https://raw.githubusercontent.com/mmmmmmbbcvb-eng/Dial/main/docs/screenshots/player.jpg" alt="Dial music player" width="100%"><br>
-        <strong>🎧 Music Player</strong>
-      </td>
-      <td width="50%" align="center">
-        <img src="https://raw.githubusercontent.com/mmmmmmbbcvb-eng/Dial/main/docs/screenshots/home-dials.jpg" alt="Dial home and discovery" width="100%"><br>
-        <strong>✨ Home & Discovery</strong>
-      </td>
+      <td width="33%" align="center"><img src="docs/screenshots/01-intro.jpg" alt="Dial intro" width="100%"></td>
+      <td width="33%" align="center"><img src="docs/screenshots/02-home.jpg" alt="Home" width="100%"></td>
+      <td width="33%" align="center"><img src="docs/screenshots/03-album.jpg" alt="Album page" width="100%"></td>
     </tr>
     <tr>
-      <td width="50%" align="center">
-        <img src="https://raw.githubusercontent.com/mmmmmmbbcvb-eng/Dial/main/docs/screenshots/pages-wide.jpg" alt="Dial artist and album pages" width="100%"><br>
-        <strong>🎤 Artist & Album Pages</strong>
-      </td>
-      <td width="50%" align="center">
-        <img src="https://raw.githubusercontent.com/mmmmmmbbcvb-eng/Dial/main/docs/screenshots/library.jpg" alt="Dial music library" width="100%"><br>
-        <strong>📚 Music Library</strong>
-      </td>
+      <td width="33%" align="center"><img src="docs/screenshots/04-review.jpg" alt="Song rating" width="100%"></td>
+      <td width="33%" align="center"><img src="docs/screenshots/05-explore.jpg" alt="Explore" width="100%"></td>
+      <td width="33%" align="center"><img src="docs/screenshots/06-search.jpg" alt="Search" width="100%"></td>
+    </tr>
+    <tr>
+      <td width="33%" align="center"><img src="docs/screenshots/07-profile.jpg" alt="Profile" width="100%"></td>
+      <td width="33%" align="center"><img src="docs/screenshots/08-preview.jpg" alt="Song preview" width="100%"></td>
+      <td width="33%" align="center"><img src="docs/screenshots/09-discover.jpg" alt="Explore and search" width="100%"></td>
+    </tr>
+    <tr>
+      <td width="33%" align="center"><img src="docs/screenshots/10-community.jpg" alt="Reviews and profile" width="100%"></td>
+      <td width="33%" align="center"><img src="docs/screenshots/11-design.jpg" alt="Design" width="100%"></td>
+      <td width="33%" align="center"><img src="docs/screenshots/artist.webp" alt="Artist page in motion" width="100%"></td>
     </tr>
   </table>
-  <img src="https://raw.githubusercontent.com/mmmmmmbbcvb-eng/Dial/main/docs/screenshots/customize.jpg" alt="Dial customization" width="78%"><br>
-  <strong>🎨 Make the experience yours</strong>
 </div>
 
 ---
