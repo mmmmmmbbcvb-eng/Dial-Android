@@ -1,85 +1,87 @@
 <div align="center">
 
+<img src="docs/screenshots/12-banner.jpg" alt="Dial: listen, rate, discover" width="100%">
+
+# DIAL
+
+**Your music. Your world. Your people.**
+
+A home for the songs you love and the words you have about them.
+
+<p>
+  <a href="https://github.com/mmmmmmbbcvb-eng/Dial-Android/releases/latest"><img src="https://img.shields.io/github/v/release/mmmmmmbbcvb-eng/Dial-Android?style=flat-square&color=D28C6A&labelColor=171717&label=version" alt="Latest version"></a>
+  <a href="https://github.com/mmmmmmbbcvb-eng/Dial-Android/releases"><img src="https://img.shields.io/github/downloads/mmmmmmbbcvb-eng/Dial-Android/total?style=flat-square&color=D28C6A&labelColor=171717" alt="Downloads"></a>
+  <a href="https://github.com/mmmmmmbbcvb-eng/Dial-Android/stargazers"><img src="https://img.shields.io/github/stars/mmmmmmbbcvb-eng/Dial-Android?style=flat-square&color=D28C6A&labelColor=171717" alt="Stars"></a>
+  <a href="https://github.com/mmmmmmbbcvb-eng/Dial-Android/forks"><img src="https://img.shields.io/github/forks/mmmmmmbbcvb-eng/Dial-Android?style=flat-square&color=D28C6A&labelColor=171717" alt="Forks"></a>
+  <img src="https://img.shields.io/github/license/mmmmmmbbcvb-eng/Dial-Android?style=flat-square&color=D28C6A&labelColor=171717" alt="License">
+  <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmmmmmmbbcvb-eng%2FDial-Android%2Fmain%2Fdocs%2Ftrending-badge.json&style=flat-square" alt="Daily GitHub Trending rank">
+</p>
+
+<p>
+  <a href="https://github.com/mmmmmmbbcvb-eng/Dial-Android/releases/latest"><strong>Download</strong></a> ·
+  <a href="https://mmmmmmbbcvb-eng.github.io/dial-/">Website</a> ·
+  <a href="https://t.me/dail1023">Telegram</a> ·
+  <a href="https://www.tiktok.com/@dail10231">TikTok</a>
+</p>
+
 <a href="https://rookieenough.github.io/Orion-Data/app/?id=dial-android">
-  <img src="https://raw.githubusercontent.com/mmmmmmbbcvb-eng/Dial-Android/main/docs/orion-store-badge.svg" alt="Get on Orion Store" width="100%">
+  <img src="docs/orion-store-badge.svg" alt="Get on Orion Store" width="100%">
 </a>
-
-# 🎧 DIAL
-
-### Your music. Your world. Your people.
-
-A music experience built around discovery, listening, and connection.
-
-<p>
-  <img src="https://img.shields.io/badge/ANDROID-APPLICATION-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android application">
-  <img src="https://img.shields.io/badge/JAVA-SOURCE-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java source">
-  <img src="https://img.shields.io/badge/PACKAGE-com.my.dial-64748B?style=for-the-badge" alt="Package">
-  <img src="https://img.shields.io/github/license/mmmmmmbbcvb-eng/Dial-Android?style=for-the-badge&color=A78BFA" alt="License">
-</p>
-
-<p>
-  <a href="https://github.com/mmmmmmbbcvb-eng/Dial-Android/stargazers"><img src="https://img.shields.io/github/stars/mmmmmmbbcvb-eng/Dial-Android?style=for-the-badge&logo=github&label=STARS&color=F5B700" alt="Stars"></a>
-  <a href="https://github.com/mmmmmmbbcvb-eng/Dial-Android/forks"><img src="https://img.shields.io/github/forks/mmmmmmbbcvb-eng/Dial-Android?style=for-the-badge&logo=git&label=FORKS&color=38BDF8" alt="Forks"></a>
-  <a href="https://img.shields.io/github/downloads/mmmmmmbbcvb-eng/Dial-Android/total"><img src="https://img.shields.io/github/downloads/mmmmmmbbcvb-eng/Dial-Android/total?style=for-the-badge&logo=github&label=DOWNLOADS&color=F97316" alt="Downloads"></a>
-</p>
-
-<p>
-  <a href="https://github.com/mmmmmmbbcvb-eng/Dial-Android/releases/latest"><img src="https://img.shields.io/github/v/release/mmmmmmbbcvb-eng/Dial-Android?style=for-the-badge&logo=android&label=LATEST%20VERSION&color=22C55E" alt="Latest version"></a>
-  <a href="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmmmmmmbbcvb-eng%2FDial-Android%2Fmain%2Fdocs%2Ftrending-badge.json&style=for-the-badge"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmmmmmmbbcvb-eng%2FDial-Android%2Fmain%2Fdocs%2Ftrending-badge.json&style=for-the-badge" alt="Daily GitHub Trending rank"></a>
-</p>
-
-<p>
-  <a href="https://mmmmmmbbcvb-eng.github.io/dial-/"><img src="https://img.shields.io/badge/OFFICIAL%20WEBSITE-VISIT-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://t.me/dail1023"><img src="https://img.shields.io/badge/TELEGRAM-JOIN-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
-  <a href="https://www.tiktok.com/@dail10231"><img src="https://img.shields.io/badge/TIKTOK-FOLLOW-111111?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
-</p>
 
 </div>
 
 ---
 
-> [!NOTE]
-> **Project spotlight:** Dial is an independent Android music project focused on making music discovery and listening feel personal. The Trending badge checks GitHub's public **daily Java Trending** list and is refreshed automatically once a day. It shows a position only when Dial appears on that list; otherwise it says **Not ranked today**.
+## <img src="docs/icons/music.svg" width="30" align="center" alt=""> Why Dial
 
-## 🌈 Project overview
+Music is more than a play button. Dial brings listening, discovery and your own collection into one calm, dark space, where every album brings its own colours.
 
-Dial brings music discovery, listening, and your personal collection together. Explore artists and albums, enjoy an artwork-focused player, and make every listening session your own.
+<div align="center">
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-
-### 🎵 Listen
-Playback controls, lyrics, favourites, and track details in a focused player.
-
-</td>
-    <td width="50%" valign="top">
-
-### 🧭 Discover
-Explore artists, albums, moods, and playlists from one place.
-
-</td>
+    <td width="50%" valign="top" align="center">
+      <img src="docs/icons/music.svg" width="52" alt=""><br>
+      <strong>Listen</strong><br>
+      <sub>A focused player with lyrics, favourites and track details.</sub>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <img src="docs/icons/discover.svg" width="52" alt=""><br>
+      <strong>Discover</strong><br>
+      <sub>Artists, albums, moods and playlists in one place.</sub>
+    </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-
-### 📥 Take it offline
-Save supported tracks and keep your music close when you're offline.
-
-</td>
-    <td width="50%" valign="top">
-
-### 💿 Your library
-Keep playlists, saved tracks, albums, and your collection organised.
-
-</td>
+    <td width="50%" valign="top" align="center">
+      <img src="docs/icons/star.svg" width="52" alt=""><br>
+      <strong>Rate and review</strong><br>
+      <sub>Give songs your stars and read what others think.</sub>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <img src="docs/icons/profile.svg" width="52" alt=""><br>
+      <strong>Your profile</strong><br>
+      <sub>Your reviews, followers and lists, all together.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <img src="docs/icons/library.svg" width="52" alt=""><br>
+      <strong>Your library</strong><br>
+      <sub>Playlists, saved tracks and albums, neatly organised.</sub>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <img src="docs/icons/download.svg" width="52" alt=""><br>
+      <strong>Offline</strong><br>
+      <sub>Save supported tracks and keep them close.</sub>
+    </td>
   </tr>
 </table>
 
-## 🖼️ A look inside Dial
+</div>
+
+## <img src="docs/icons/screens.svg" width="30" align="center" alt=""> A look inside
 
 <div align="center">
-  <img src="docs/screenshots/12-banner.jpg" alt="Dial: listen, rate, discover" width="100%">
   <table>
     <tr>
       <td width="33%" align="center"><img src="docs/screenshots/01-intro.jpg" alt="Dial intro" width="100%"></td>
@@ -104,72 +106,39 @@ Keep playlists, saved tracks, albums, and your collection organised.
   </table>
 </div>
 
----
-
-## 🚀 Get Dial
+## <img src="docs/icons/download.svg" width="30" align="center" alt=""> Get Dial
 
 <div align="center">
 
-### Ready to make music personal?
+**Ready when you are.**
 
-<a href="https://github.com/mmmmmmbbcvb-eng/Dial-Android/releases/latest">
-  <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20DIAL-LATEST%20ANDROID%20RELEASE-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="Download Dial">
-</a>
-
-<p>
-  <a href="https://github.com/mmmmmmbbcvb-eng/Dial-Android/releases/latest">Latest release</a>
-  · <a href="https://github.com/mmmmmmbbcvb-eng/Dial-Android/releases">All versions</a>
-  · <a href="https://rookieenough.github.io/Orion-Data/app/?id=dial-android">Orion Store</a>
-  · <a href="https://github.com/mmmmmmbbcvb-eng/Dial-Android/issues">Report an issue</a>
-</p>
+[Latest release](https://github.com/mmmmmmbbcvb-eng/Dial-Android/releases/latest) · [All versions](https://github.com/mmmmmmbbcvb-eng/Dial-Android/releases) · [Orion Store](https://rookieenough.github.io/Orion-Data/app/?id=dial-android) · [Report an issue](https://github.com/mmmmmmbbcvb-eng/Dial-Android/issues)
 
 </div>
 
-## 📌 Project notes
-
-> [!TIP]
-> **Want to follow development?** Check the Releases page for new builds and version notes.
-
-> [!IMPORTANT]
-> **Package:** `com.my.dial` · **Platform:** Android · **Main language:** Java.
-
 > [!WARNING]
-> Download APK files only from the project's official GitHub Releases or the linked Orion Store page.
+> Download APK files only from the official GitHub Releases or the linked Orion Store page.
 
-## 📊 Project details
+## <img src="docs/icons/info.svg" width="30" align="center" alt=""> Project details
 
 | | |
 |:--|:--|
-| 🏷️ App | **Dial** |
-| 📦 Package | `com.my.dial` |
-| 📱 Platform | Android |
-| ☕ Main language | Java |
-| 🟢 Latest release | [Open latest version](https://github.com/mmmmmmbbcvb-eng/Dial-Android/releases/latest) |
-| 🏪 Orion Store | [View Dial Android](https://rookieenough.github.io/Orion-Data/app/?id=dial-android) |
-| 🌐 Website | [Official Dial website](https://mmmmmmbbcvb-eng.github.io/dial-/) |
-| 💻 Source | [Dial Android on GitHub](https://github.com/mmmmmmbbcvb-eng/Dial-Android) |
+| App | **Dial** |
+| Package | `com.my.dial` |
+| Platform | Android |
+| Main language | Java |
+| Source | [Dial Android on GitHub](https://github.com/mmmmmmbbcvb-eng/Dial-Android) |
 
-## 💬 Community
+> [!NOTE]
+> Dial is an independent Android music project. The Trending badge checks GitHub's public **daily Java Trending** list once a day, and says **Not ranked today** when Dial is not on it.
 
-<div align="center">
-  <a href="https://t.me/dail1023"><img src="https://img.shields.io/badge/TELEGRAM-NEWS%20%26%20UPDATES-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
-  &nbsp;
-  <a href="https://www.tiktok.com/@dail10231"><img src="https://img.shields.io/badge/TIKTOK-VIDEOS%20%26%20PREVIEWS-111111?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
-  &nbsp;
-  <a href="https://mmmmmmbbcvb-eng.github.io/dial-/"><img src="https://img.shields.io/badge/WEBSITE-EXPLORE-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-</div>
-
-## ⭐ Support Dial
-
-If you enjoy the project, leave a star, share Dial with a music lover, or report an issue. Every bit of support helps the project grow.
+## <img src="docs/icons/star.svg" width="30" align="center" alt=""> Support Dial
 
 <div align="center">
 
-<a href="https://github.com/mmmmmmbbcvb-eng/Dial-Android/stargazers"><img src="https://img.shields.io/badge/⭐%20STAR%20THE%20REPOSITORY-SUPPORT%20DIAL-F5B700?style=for-the-badge" alt="Star the repository"></a>
+Enjoying Dial? [Leave a star](https://github.com/mmmmmmbbcvb-eng/Dial-Android/stargazers), share it with a music lover, or tell us what could be better.
 
----
-
-### **DIAL**
-*Your music. Your world. Your people.*
+**DIAL**<br>
+<sub>Your music. Your world. Your people.</sub>
 
 </div>
