@@ -1,0 +1,29 @@
+name: Update GitHub Trending rank
+
+on:
+  schedule:
+    - cron: "17 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  trending:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Update daily Java trending position
+        run: python3 .github/scripts/update_trending.py
+      - name: Commit badge data when changed
+        run: |
+          if git diff --quiet -- docs/trending-badge.json; then
+            echo "Trending badge is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/trending-badge.json
+          git commit -m "Update GitHub Trending badge"
+          git push
